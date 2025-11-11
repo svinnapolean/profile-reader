@@ -1,0 +1,42 @@
+{
+  "results": {
+    "kmeans": {
+      "n_clusters": 2,
+      "silhouette_score": 0.0894540399312973,
+      "labels": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "dbscan": {
+      "n_clusters": 0,
+      "silhouette_score": -1.0,
+      "labels": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "agglomerative": {
+      "n_clusters": 3,
+      "silhouette_score": 0.025104504078626633,
+      "labels": [
+        0,
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "metadata": {
+    "num_resumes": 4,
+    "feature_shape": [
+      4,
+      768
+    ],
+    "timestamp": "2025-11-10T19:07:48.816864"
+  }
+}

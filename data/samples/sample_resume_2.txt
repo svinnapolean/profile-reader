@@ -1,0 +1,99 @@
+Sarah Johnson
+Data Scientist & ML Engineer
+
+CONTACT DETAILS
+📧 sarah.johnson@gmail.com
+📱 +1 (555) 987-6543
+💼 linkedin.com/in/sarahjohnson-ml
+🔗 github.com/sarahj-ml
+📍 New York, NY
+
+SUMMARY
+Experienced Data Scientist with 6+ years in machine learning, deep learning, and statistical analysis. Passionate about transforming complex data into actionable business insights using cutting-edge AI technologies.
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Scientist | DataTech Solutions | March 2021 - Present
+• Developed and deployed ML models improving customer retention by 25%
+• Built recommendation systems using collaborative filtering and deep learning
+• Created data pipelines processing 1TB+ daily using Apache Spark
+• Led cross-functional team of 5 data engineers and analysts
+• Tech Stack: Python, TensorFlow, PyTorch, Spark, Kubernetes, MLflow
+
+Machine Learning Engineer | AI Innovations Lab | Jan 2019 - Feb 2021
+• Implemented computer vision models for medical image analysis
+• Optimized model performance achieving 95% accuracy on clinical datasets
+• Deployed models to production using Docker and Kubernetes
+• Collaborated with medical professionals to validate model outputs
+• Technologies: Python, OpenCV, TensorFlow, Keras, Docker, AWS SageMaker
+
+Data Analyst | FinanceFirst Corp | Jun 2017 - Dec 2018
+• Performed statistical analysis on financial market data
+• Created interactive dashboards using Tableau and Power BI
+• Developed automated reporting systems saving 20+ hours weekly
+• Conducted A/B testing for product features
+• Tools: Python, R, SQL, Tableau, Power BI, Excel
+
+Research Assistant | University ML Lab | Sep 2016 - May 2017
+• Conducted research on natural language processing algorithms
+• Published 2 papers in peer-reviewed journals
+• Assisted in grant proposal writing securing $500K funding
+• Technologies: Python, NLTK, scikit-learn, matplotlib
+
+EDUCATION
+
+Master of Science in Data Science
+Columbia University | 2015 - 2017
+Thesis: "Deep Learning Approaches for Time Series Forecasting"
+GPA: 3.9/4.0
+
+Bachelor of Science in Statistics
+New York University | 2011 - 2015
+Summa Cum Laude, GPA: 3.85/4.0
+
+TECHNICAL EXPERTISE
+
+Programming: Python, R, SQL, Scala, Java
+ML/AI Libraries: TensorFlow, PyTorch, scikit-learn, Keras, XGBoost
+Data Processing: Pandas, NumPy, Apache Spark, Dask
+Visualization: Matplotlib, Seaborn, Plotly, Tableau, Power BI
+Cloud Platforms: AWS (SageMaker, EC2, S3), Google Cloud Platform, Azure
+Databases: PostgreSQL, MongoDB, Cassandra, Snowflake
+MLOps: MLflow, Kubeflow, Docker, Kubernetes, Jenkins
+
+NOTABLE PROJECTS
+
+Customer Churn Prediction Model | DataTech Solutions
+• Developed ensemble model combining XGBoost and neural networks
+• Achieved 92% precision in identifying at-risk customers
+• Model deployed to production serving real-time predictions
+• Impact: Reduced churn rate by 18%, saving $2M annually
+
+Medical Image Classification System | AI Innovations Lab
+• Built CNN model for detecting skin cancer in dermatological images
+• Collaborated with dermatologists for data annotation and validation
+• Model achieved 96% accuracy, comparable to specialist diagnoses
+• Technologies: TensorFlow, OpenCV, Flask, Docker
+
+Stock Market Sentiment Analysis | Personal Project
+• Created NLP pipeline analyzing financial news sentiment
+• Implemented LSTM networks for stock price prediction
+• Built web dashboard displaying real-time predictions
+• GitHub: github.com/sarahj-ml/stock-sentiment-analysis
+
+CERTIFICATIONS & ACHIEVEMENTS
+• AWS Certified Machine Learning - Specialty (2022)
+• Google Cloud Professional ML Engineer (2021)
+• TensorFlow Developer Certificate (2020)
+• Kaggle Master (Top 1% in competitions)
+• Winner: NYC Data Science Hackathon 2019
+
+PUBLICATIONS
+1. "Advanced Time Series Forecasting using Deep Neural Networks" - Journal of ML Research (2018)
+2. "Ensemble Methods for Financial Market Prediction" - IEEE Conference on Data Mining (2019)
+3. "Ethical Considerations in Medical AI Systems" - Nature Digital Medicine (2020)
+
+VOLUNTEER EXPERIENCE
+• Data Science Mentor at Women in Tech NYC (2019-Present)
+• Volunteer Teacher: Python for Data Science workshop series
+• Open Source Contributor: scikit-learn, pandas libraries

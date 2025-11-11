@@ -1,0 +1,73 @@
+# Core Dependencies for Resume Information Extraction with Unsupervised Deep Learning & LangChain
+
+# Document Processing Libraries
+pdfplumber==0.11.8
+python-docx==1.2.0
+PyMuPDF==1.26.6
+docx2txt==0.9
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# LangChain Ecosystem
+langchain==0.3.9
+langchain-community==0.3.8
+langchain-experimental==0.3.3
+langchain-core==0.3.18
+langchain-text-splitters==0.3.2
+
+# Deep Learning Frameworks
+torch==2.5.1
+transformers==4.46.2
+sentence-transformers==3.2.1
+datasets==3.1.0
+
+# Unsupervised Learning & ML
+scikit-learn==1.5.2
+umap-learn==0.5.6
+hdbscan==0.8.39
+numpy==1.26.4
+scipy==1.14.1
+
+# Vector Databases & Embeddings
+chromadb==0.5.20
+faiss-cpu==1.9.0
+pinecone-client==5.0.1
+
+# Data Processing & Analysis
+pandas==2.2.3
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.24.1
+
+# API Framework
+fastapi==0.115.4
+uvicorn==0.32.0
+python-multipart==0.0.12
+pydantic==2.9.2
+
+# Testing & Development
+pytest==8.3.3
+pytest-asyncio==0.24.0
+jupyter==1.1.1
+notebook==7.2.2
+ipykernel==6.29.5
+
+# Experiment Tracking & MLOps
+mlflow==2.18.0
+wandb==0.18.5
+
+# Utility Libraries
+python-dotenv==1.0.1
+tqdm==4.66.6
+regex==2024.9.11
+nltk==3.9.1
+spacy==3.8.2
+
+# Development Tools
+black==24.10.0
+flake8==7.1.1
+isort==5.13.2
+
+# Optional: For advanced features
+streamlit==1.39.0
+gradio==5.6.0
