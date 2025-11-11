@@ -5,10 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+**Author**: Vincent Susai  
+**Email**: svinnapolean@yahoo.co.in  
+**GitHub**: https://github.com/svinnapolean  
+**LinkedIn**: https://linkedin.com/in/vincent-susai
+
 ## [1.0.0] - 2025-11-10
 
 ### Added
-- **Complete Resume Information Extraction System**
+- **Complete Resume Information Extraction System** by Vincent Susai
 - Custom miniLM architecture with 67.3M parameters
 - Multi-format document processing (PDF, DOCX, DOC, TXT)
 - LangChain integration for advanced document processing

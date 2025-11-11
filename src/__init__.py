@@ -4,13 +4,16 @@ Profile Reader - Resume Information Extraction System
 A comprehensive system for extracting structured information from resumes using
 advanced NLP techniques, custom miniLM architecture, and unsupervised learning.
 
-Author: Profile Reader Team
+Author: Vincent Susai
+Email: svinnapolean@yahoo.co.in
+GitHub: https://github.com/svinnapolean
+LinkedIn: https://linkedin.com/in/vincent-susai
 License: MIT
 """
 
 __version__ = "1.0.0"
-__author__ = "Profile Reader Team"
-__email__ = "contact@profile-reader.com"
+__author__ = "Vincent Susai"
+__email__ = "svinnapolean@yahoo.co.in"
 
 # Main components
 from .data_preprocessing.document_processor import ResumeDocumentProcessor

@@ -2,6 +2,10 @@
 
 We welcome contributions to the Profile Reader project! This document provides guidelines for contributing to the project.
 
+**Project Maintainer**: Vincent Susai ([svinnapolean@yahoo.co.in](mailto:svinnapolean@yahoo.co.in))  
+**GitHub**: [https://github.com/svinnapolean](https://github.com/svinnapolean)  
+**LinkedIn**: [https://linkedin.com/in/vincent-susai](https://linkedin.com/in/vincent-susai)
+
 ## Development Setup
 
 1. **Clone the repository**

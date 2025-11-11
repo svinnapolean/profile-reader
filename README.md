@@ -443,11 +443,19 @@ This is an educational project demonstrating advanced NLP and unsupervised learn
 
 This project is for educational and research purposes.
 
+**Author**: Vincent Susai  
+**Email**: [svinnapolean@yahoo.co.in](mailto:svinnapolean@yahoo.co.in)  
+**GitHub**: [https://github.com/svinnapolean](https://github.com/svinnapolean)  
+**LinkedIn**: [https://linkedin.com/in/vincent-susai](https://linkedin.com/in/vincent-susai)  
+
+Licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
 ---
 
 ## 🔗 Links
 
-- **Project Repository**: This directory structure
+- **Project Repository**: [https://github.com/svinnapolean/profile-reader](https://github.com/svinnapolean/profile-reader)
+- **Author GitHub**: [https://github.com/svinnapolean](https://github.com/svinnapolean)
 - **Data Samples**: `./data/samples/`
 - **Notebooks**: `./notebooks/data_exploration.ipynb`
 - **Model Architecture**: `./src/model/mini_lm.py`

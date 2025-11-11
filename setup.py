@@ -19,8 +19,8 @@ def read_requirements():
 setup(
     name="profile-reader",
     version="1.0.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    author="Vincent Susai",
+    author_email="svinnapolean@yahoo.co.in",
     description="Advanced Resume Information Extraction System with Custom miniLM and Unsupervised Learning",
     long_description=read_readme(),
     long_description_content_type="text/markdown",

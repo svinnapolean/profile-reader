@@ -2,6 +2,11 @@
 """
 Complete Resume Information Extraction Pipeline
 
+Author: Vincent Susai
+Email: svinnapolean@yahoo.co.in
+GitHub: https://github.com/svinnapolean
+LinkedIn: https://linkedin.com/in/vincent-susai
+
 This script demonstrates the full workflow of the miniLM resume information extraction system:
 1. Document Processing with LangChain
 2. Information Extraction with Structured Output
