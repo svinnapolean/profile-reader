@@ -100,6 +100,24 @@ ENV/
 env.bak/
 venv.bak/
 
+# Personal/Private Information
+*.private
+*.secret
+*_private.*
+*_secret.*
+personal_info.*
+secrets.*
+config_private.*
+.env.local
+.env.production
+
+# Sensitive data patterns
+*gmail*
+*phone*
+*personal*
+*private*
+*secret*
+
 # Spyder project settings
 .spyderproject
 .spyproject
